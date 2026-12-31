@@ -1,21 +1,121 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EDORIA</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#fbf7ea;color:#222;text-align:center}
-nav{padding:20px;font-size:30px;letter-spacing:6px;color:#39452a;font-weight:bold}
-.hero{padding:55px 20px;background:linear-gradient(#fffdf4,#efe3bd)}
-.hero h1{font-size:42px;color:#39452a}.hero p{color:#777;line-height:1.8}
-.btn{background:#39452a;color:#f3e5b8;border:0;padding:13px 32px;border-radius:40px;font-size:16px;cursor:pointer}
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDORIA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#fffdf8;color:#222;text-align:center}
+nav{padding:20px;font-size:28px;letter-spacing:6px;color:#b8912f;font-weight:bold}
+.hero{padding:60px 20px;background:linear-gradient(#fff,#f7ecd2)}
+.hero h1{font-size:42px;margin:10px}.hero p{color:#777;line-height:1.8}
+.btn{background:#c9a227;color:#fff;border:0;padding:14px 35px;border-radius:40px;font-size:17px}
 .products{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;padding:35px 15px}
-.card{background:#fffdf4;width:240px;padding:18px;border:1px solid #d8c58a;border-radius:24px;box-shadow:0 10px 30px #39452a18}
-.img{height:160px;background:#f4ecd2;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:55px}
-.price{color:#b8912f;font-size:21px;font-weight:bold;margin:10px}
-.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:10px 15px 45px}
-.tcard{background:#fffdf4;width:230px;padding:24px 16px;border:1px solid #d8c58a;border-radius:20px}
-.tcard div{font-size:38px}.tcard h3{color:#39452a}.tcard p{color:#777;line-height:1.7}
+.card{background:#fff;width:250px;padding:18px;border:1px solid #ead9a8;border-radius:24px;box-shadow:0 10px 30px #c9a22722}
+.img{height:180px;background:#faf3df;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:55px}
+.price{color:#b8912f;font-size:20px;font-weight:bold}
 footer{padding:30px;color:#999}
-</style></head><body>
+
+#intro{position:fixed;inset:0;background:#fffdf8;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .8s}
+#intro.hide{opacity:0;pointer-events:none}
+#intro .name{font-size:52px;font-weight:bold;letter-spacing:10px;color:#b8912f;direction:ltr}
+#intro .name span{display:inline-block;opacity:0;transform:translateY(25px);animation:up .7s forwards}
+@keyframes up{to{opacity:1;transform:none}}
+#intro .line{width:0;height:2px;background:linear-gradient(90deg,transparent,#c9a227,transparent);margin-top:18px;animation:line 1.2s .8s forwards}
+@keyframes line{to{width:220px}}
+#intro .sub{margin-top:16px;color:#a98a4a;opacity:0;animation:up .8s 1.2s forwards}
+#intro .spark{position:absolute;color:#c9a227;opacity:0;animation:spark 1.6s forwards}
+@keyframes spark{0%{opacity:0;transform:scale(.3)}40%{opacity:1}100%{opacity:0;transform:scale(1.4) translateY(-25px)}}
+
+body{border:3px solid #c9a227;outline:1px solid #c9a227;outline-offset:-9px;min-height:100vh}
+nav{background:#3d4a2a;color:#e8c877;border-bottom:2px solid #c9a227}
+.corner{position:fixed;font-size:34px;z-index:50;pointer-events:none}
+.c1{top:8px;right:10px}.c2{top:8px;left:10px;transform:scaleX(-1)}
+.c3{bottom:8px;right:10px;transform:scaleY(-1)}.c4{bottom:8px;left:10px;transform:scale(-1)}
+.orn{color:#a98a4a;letter-spacing:5px;padding:14px}
+footer{background:#3d4a2a;color:#e8c877;border-top:2px solid #c9a227}
+
+body{font-family:'Tajawal',Arial,sans-serif}
+h1,h2,h3,nav,.banner{font-family:'Amiri',serif}
+.hero h1{font-size:50px;color:#3d4a2a}
+
+.corner{display:none}
+.branch{position:fixed;width:150px;height:150px;z-index:60;pointer-events:none;filter:drop-shadow(0 4px 6px #0003)}
+.b1{top:0;right:0}.b2{top:0;left:0;transform:scaleX(-1)}
+.b3{bottom:0;right:0;transform:scaleY(-1)}.b4{bottom:0;left:0;transform:scale(-1)}
+
+.branch{display:none!important}
+.hero,.products{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23b8912f' stroke-opacity='.28'%3E%3Cpath d='M30 55 Q55 20 85 18 Q82 50 50 62 Q35 65 30 55Z'/%3E%3Cpath d='M32 54 Q58 38 83 20'/%3E%3Cpath d='M95 120 Q112 95 132 92 Q130 116 108 124 Q98 126 95 120Z'/%3E%3Cpath d='M97 119 Q114 106 130 94'/%3E%3Ccircle cx='115' cy='35' r='2' fill='%233d4a2a' fill-opacity='.25' stroke='none'/%3E%3Ccircle cx='25' cy='110' r='2' fill='%233d4a2a' fill-opacity='.25' stroke='none'/%3E%3C/g%3E%3C/svg%3E");background-size:140px}
+.hero{background-color:#fffdf8}
+
+body{background:#f7f1de}
+.hero,.products{background:transparent}
+nav{background:#39452a;color:#d8b45a;margin:18px 14px;padding:18px 10px;
+border:2px solid #c9a227;outline:1px solid #c9a227;outline-offset:5px;
+border-radius:6px;box-shadow:0 8px 25px #39452a33}
+.branch{display:block;width:230px;height:230px;opacity:.16;z-index:0;filter:sepia(.4)}
+.b1{top:180px;right:-70px;transform:rotate(25deg)}
+.b2{top:650px;left:-70px;transform:scaleX(-1) rotate(25deg)}
+.b3,.b4{display:none}
+.hero,.products{position:relative;z-index:1}
+.orn{color:#b8912f;font-size:20px;letter-spacing:4px}
+.card{background:#fffdf4cc}
+
+.side{position:fixed;width:210px;z-index:0;opacity:.15;pointer-events:none}
+.s1{top:300px;right:-65px;transform:rotate(20deg)}
+.s2{top:820px;left:-65px;transform:scaleX(-1) rotate(20deg)}
+body{background:#f7f1de url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%22160%22%3E%3Cg fill=%22none%22 stroke=%22%23b8912f%22 stroke-opacity=%22.28%22 stroke-width=%221.6%22%3E%3Ccircle cx=%2280%22 cy=%2280%22 r=%2234%22/%3E%3Ccircle cx=%2280%22 cy=%2280%22 r=%2212%22/%3E%3Cpath d=%22M80 8 Q104 44 80 72 Q56 44 80 8%22/%3E%3Cpath d=%22M80 152 Q104 116 80 88 Q56 116 80 152%22/%3E%3Cpath d=%22M8 80 Q44 56 72 80 Q44 104 8 80%22/%3E%3Cpath d=%22M152 80 Q116 56 88 80 Q116 104 152 80%22/%3E%3C/g%3E%3C/svg%3E")}.hero,.products{background:transparent}
+body{background:#f7f1de;background-image:none}
+.branch,.side{display:none!important}
+
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:20px 15px 45px;position:relative;z-index:1}
+.tcard{background:#fffdf4;width:230px;padding:24px 16px;border:1px solid #d8c58a;border-radius:20px;box-shadow:0 8px 24px #39452a14}
+.tcard div{font-size:38px}
+.tcard h3{color:#39452a;margin:10px 0 6px}
+.tcard p{color:#777;margin:0;line-height:1.7}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet"></head>
+<body><svg class="side s1" viewBox="0 0 150 150"><path d="M150 0 Q90 10 55 55" stroke="#6b5a1e" stroke-width="3" fill="none"/><g fill="#5a6b3a"><path d="M140 5 Q110 0 100 28 Q128 34 140 5"/><path d="M118 14 Q88 12 76 42 Q106 46 118 14"/><path d="M95 30 Q66 32 56 62 Q86 62 95 30"/><path d="M76 48 Q50 56 44 84 Q72 78 76 48"/><path d="M132 22 Q124 52 96 60 Q100 30 132 22"/><path d="M108 40 Q102 70 76 80 Q78 50 108 40"/></g></svg><svg class="side s2" viewBox="0 0 150 150"><path d="M150 0 Q90 10 55 55" stroke="#6b5a1e" stroke-width="3" fill="none"/><g fill="#5a6b3a"><path d="M140 5 Q110 0 100 28 Q128 34 140 5"/><path d="M118 14 Q88 12 76 42 Q106 46 118 14"/><path d="M95 30 Q66 32 56 62 Q86 62 95 30"/><path d="M76 48 Q50 56 44 84 Q72 78 76 48"/><path d="M132 22 Q124 52 96 60 Q100 30 132 22"/><path d="M108 40 Q102 70 76 80 Q78 50 108 40"/></g></svg><svg width="0" height="0"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#7a8b4f"/><stop offset=".55" stop-color="#3d4a2a"/><stop offset="1" stop-color="#222e16"/>
+</linearGradient><g id="br"><g>
+<path d="M150 0 Q90 10 55 55" stroke="#6b5a1e" stroke-width="3" fill="none"/>
+<g fill="url(#g)" stroke="#2f3d1f" stroke-width="1">
+<path d="M140 5 Q110 0 100 28 Q128 34 140 5"/>
+<path d="M118 14 Q88 12 76 42 Q106 46 118 14"/>
+<path d="M95 30 Q66 32 56 62 Q86 62 95 30"/>
+<path d="M76 48 Q50 56 44 84 Q72 78 76 48"/>
+<path d="M132 22 Q124 52 96 60 Q100 30 132 22"/>
+<path d="M108 40 Q102 70 76 80 Q78 50 108 40"/>
+</g>
+<g stroke="#c9a227" stroke-width="1.4" fill="none">
+<path d="M138 7 Q118 16 103 27"/><path d="M116 16 Q96 28 79 41"/>
+<path d="M93 32 Q74 46 59 61"/><path d="M130 24 Q116 44 99 58"/>
+</g></g></g></defs></svg><svg class="branch b1" viewBox="0 0 150 150"><use href="#br"/></svg><svg class="branch b2" viewBox="0 0 150 150"><use href="#br"/></svg><svg class="branch b3" viewBox="0 0 150 150"><use href="#br"/></svg><svg class="branch b4" viewBox="0 0 150 150"><use href="#br"/></svg><div id="intro">
+<span class="spark" style="top:32%;left:22%">✨</span>
+<span class="spark" style="top:28%;right:24%;animation-delay:.4s">✨</span>
+<span class="spark" style="top:58%;left:30%;animation-delay:.8s">✦</span>
+<span class="spark" style="top:60%;right:28%;animation-delay:1s">✦</span>
+<div class="name"><span>E</span><span style="animation-delay:.15s">D</span><span style="animation-delay:.3s">O</span><span style="animation-delay:.45s">R</span><span style="animation-delay:.6s">I</span><span style="animation-delay:.75s">A</span></div>
+<div class="line"></div>
+<div class="sub">جمالك الطبيعي يبدأ من هنا</div>
+</div>
+<script>setTimeout(()=>{document.getElementById('intro').classList.add('hide')},2600)</script>
+
 <nav>EDORIA</nav>
-<section class="hero"><div>✨ منتجات طبيعية للبشرة والشعر ✨</div><h1>جمالك الطبيعي<br>يبدأ من هنا</h1><p>عناية ناعمة بمكونات طبيعية، لبشرة نضرة وشعر صحي كل يوم</p><button class="btn">تسوقي الآن</button></section>
-<div class="products" id="p"></div>
+<span class="corner c1">🌿</span><span class="corner c2">🌿</span>
+<span class="corner c3">🌿</span><span class="corner c4">🌿</span><div class="orn">• ── 🌿 ── •</div><section class="hero">
+<img src="hero.jpg" style="width:100%;max-width:900px;border-radius:20px">
+<div>✨ منتجات طبيعية للبشرة ✨</div>
+<h1>جمالك الطبيعي<br>يبدأ من هنا</h1>
+<p>عناية ناعمة بمكونات طبيعية، لبشرة نضرة وصحية كل يوم</p>
+<button class="btn">تسوقي الآن</button>
+</section>
+<div class="products">
+<div class="card"><div class="img">🧴</div><h3>منتج 1</h3><p>وصف المنتج هنا</p><div class="price">0 جنيه</div><br><button class="btn">اطلبي الآن</button></div>
+<div class="card"><div class="img">🌸</div><h3>منتج 2</h3><p>وصف المنتج هنا</p><div class="price">0 جنيه</div><br><button class="btn">اطلبي الآن</button></div>
+<div class="card"><div class="img">🍯</div><h3>منتج 3</h3><p>وصف المنتج هنا</p><div class="price">0 جنيه</div><br><button class="btn">اطلبي الآن</button></div>
+</div>
+<div class="orn">• ── 🌿 ── •</div>
 <section class="trust">
 <div class="tcard"><div>🌿</div><h3>طبيعي 100%</h3><p>مكونات طبيعية آمنة على البشرة</p></div>
 <div class="tcard"><div>🚚</div><h3>توصيل سريع</h3><p>لباب البيت في كل المحافظات</p></div>
@@ -23,6 +123,13 @@ footer{padding:30px;color:#999}
 </section>
 <footer>EDORIA © 2026</footer>
 <script>
-const items=[["🧴","الشامبو",40],["🌿","البلسم",40],["🎁","عرض خاص: شامبو + بلسم",70],["🍯","زيت الشعر 30 مل",65],["🍯","زيت الشعر 50 مل",115],["🍯","زيت الشعر 125 مل",200],["🌸","مخمرية للشعر",60],["✨","مخمرية جسم",55],["👁️","سيروم الرموش",55],["🫧","اسكراب الوجه",60],["💧","سيروم البشرة",80],["💅","سيروم الأظافر",55],["🌙","سيروم الهالات السودا",40]];
-document.getElementById('p').innerHTML=items.map(x=>`<div class="card"><div class="img">${x[0]}</div><h3>${x[1]}</h3><div class="price">${x[2]} جنيه</div><button class="btn">اطلبي الآن</button></div>`).join('');
-</script></body></html>
+function reveal(){
+ document.querySelectorAll('.hero,.card,footer,.orn').forEach(el=>{
+  el.classList.add('reveal');
+  if(el.getBoundingClientRect().top < innerHeight-60) el.classList.add('show');
+ });
+}
+addEventListener('scroll',reveal);
+setTimeout(reveal,300);
+</script></body>
+</html>
