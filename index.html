@@ -15,9 +15,30 @@ nav{padding:20px;font-size:28px;letter-spacing:6px;color:#b8912f;font-weight:bol
 .img{height:180px;background:#faf3df;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:55px}
 .price{color:#b8912f;font-size:20px;font-weight:bold}
 footer{padding:30px;color:#999}
+
+#intro{position:fixed;inset:0;background:#fffdf8;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .8s}
+#intro.hide{opacity:0;pointer-events:none}
+#intro .name{font-size:52px;font-weight:bold;letter-spacing:10px;color:#b8912f;direction:ltr}
+#intro .name span{display:inline-block;opacity:0;transform:translateY(25px);animation:up .7s forwards}
+@keyframes up{to{opacity:1;transform:none}}
+#intro .line{width:0;height:2px;background:linear-gradient(90deg,transparent,#c9a227,transparent);margin-top:18px;animation:line 1.2s .8s forwards}
+@keyframes line{to{width:220px}}
+#intro .sub{margin-top:16px;color:#a98a4a;opacity:0;animation:up .8s 1.2s forwards}
+#intro .spark{position:absolute;color:#c9a227;opacity:0;animation:spark 1.6s forwards}
+@keyframes spark{0%{opacity:0;transform:scale(.3)}40%{opacity:1}100%{opacity:0;transform:scale(1.4) translateY(-25px)}}
 </style>
 </head>
-<body>
+<body><div id="intro">
+<span class="spark" style="top:32%;left:22%">✨</span>
+<span class="spark" style="top:28%;right:24%;animation-delay:.4s">✨</span>
+<span class="spark" style="top:58%;left:30%;animation-delay:.8s">✦</span>
+<span class="spark" style="top:60%;right:28%;animation-delay:1s">✦</span>
+<div class="name"><span>E</span><span style="animation-delay:.15s">D</span><span style="animation-delay:.3s">O</span><span style="animation-delay:.45s">R</span><span style="animation-delay:.6s">I</span><span style="animation-delay:.75s">A</span></div>
+<div class="line"></div>
+<div class="sub">جمالك الطبيعي يبدأ من هنا</div>
+</div>
+<script>setTimeout(()=>{document.getElementById('intro').classList.add('hide')},2600)</script>
+
 <nav>EDORIA</nav>
 <section class="hero">
 <img src="hero.jpg" style="width:100%;max-width:900px;border-radius:20px">
