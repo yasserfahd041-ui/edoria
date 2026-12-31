@@ -26,6 +26,14 @@ footer{padding:30px;color:#999}
 #intro .sub{margin-top:16px;color:#a98a4a;opacity:0;animation:up .8s 1.2s forwards}
 #intro .spark{position:absolute;color:#c9a227;opacity:0;animation:spark 1.6s forwards}
 @keyframes spark{0%{opacity:0;transform:scale(.3)}40%{opacity:1}100%{opacity:0;transform:scale(1.4) translateY(-25px)}}
+
+body{border:3px solid #c9a227;outline:1px solid #c9a227;outline-offset:-9px;min-height:100vh}
+nav{background:#3d4a2a;color:#e8c877;border-bottom:2px solid #c9a227}
+.corner{position:fixed;font-size:34px;z-index:50;pointer-events:none}
+.c1{top:8px;right:10px}.c2{top:8px;left:10px;transform:scaleX(-1)}
+.c3{bottom:8px;right:10px;transform:scaleY(-1)}.c4{bottom:8px;left:10px;transform:scale(-1)}
+.orn{color:#a98a4a;letter-spacing:5px;padding:14px}
+footer{background:#3d4a2a;color:#e8c877;border-top:2px solid #c9a227}
 </style>
 </head>
 <body><div id="intro">
@@ -40,7 +48,8 @@ footer{padding:30px;color:#999}
 <script>setTimeout(()=>{document.getElementById('intro').classList.add('hide')},2600)</script>
 
 <nav>EDORIA</nav>
-<section class="hero">
+<span class="corner c1">🌿</span><span class="corner c2">🌿</span>
+<span class="corner c3">🌿</span><span class="corner c4">🌿</span><div class="orn">• ── 🌿 ── •</div><section class="hero">
 <img src="hero.jpg" style="width:100%;max-width:900px;border-radius:20px">
 <div>✨ منتجات طبيعية للبشرة ✨</div>
 <h1>جمالك الطبيعي<br>يبدأ من هنا</h1>
@@ -52,6 +61,6 @@ footer{padding:30px;color:#999}
 <div class="card"><div class="img">🌸</div><h3>منتج 2</h3><p>وصف المنتج هنا</p><div class="price">0 جنيه</div><br><button class="btn">اطلبي الآن</button></div>
 <div class="card"><div class="img">🍯</div><h3>منتج 3</h3><p>وصف المنتج هنا</p><div class="price">0 جنيه</div><br><button class="btn">اطلبي الآن</button></div>
 </div>
-<footer>EDORIA © 2026</footer>
+<div class="orn">• ── 🌿 ── •</div><footer>EDORIA © 2026</footer>
 </body>
 </html>
