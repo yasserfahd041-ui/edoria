@@ -38,9 +38,29 @@ footer{background:#3d4a2a;color:#e8c877;border-top:2px solid #c9a227}
 body{font-family:'Tajawal',Arial,sans-serif}
 h1,h2,h3,nav,.banner{font-family:'Amiri',serif}
 .hero h1{font-size:50px;color:#3d4a2a}
+
+.corner{display:none}
+.branch{position:fixed;width:150px;height:150px;z-index:60;pointer-events:none;filter:drop-shadow(0 4px 6px #0003)}
+.b1{top:0;right:0}.b2{top:0;left:0;transform:scaleX(-1)}
+.b3{bottom:0;right:0;transform:scaleY(-1)}.b4{bottom:0;left:0;transform:scale(-1)}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet"></head>
-<body><div id="intro">
+<body><svg width="0" height="0"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#7a8b4f"/><stop offset=".55" stop-color="#3d4a2a"/><stop offset="1" stop-color="#222e16"/>
+</linearGradient><g id="br"><g>
+<path d="M150 0 Q90 10 55 55" stroke="#6b5a1e" stroke-width="3" fill="none"/>
+<g fill="url(#g)" stroke="#2f3d1f" stroke-width="1">
+<path d="M140 5 Q110 0 100 28 Q128 34 140 5"/>
+<path d="M118 14 Q88 12 76 42 Q106 46 118 14"/>
+<path d="M95 30 Q66 32 56 62 Q86 62 95 30"/>
+<path d="M76 48 Q50 56 44 84 Q72 78 76 48"/>
+<path d="M132 22 Q124 52 96 60 Q100 30 132 22"/>
+<path d="M108 40 Q102 70 76 80 Q78 50 108 40"/>
+</g>
+<g stroke="#c9a227" stroke-width="1.4" fill="none">
+<path d="M138 7 Q118 16 103 27"/><path d="M116 16 Q96 28 79 41"/>
+<path d="M93 32 Q74 46 59 61"/><path d="M130 24 Q116 44 99 58"/>
+</g></g></g></defs></svg><svg class="branch b1" viewBox="0 0 150 150"><use href="#br"/></svg><svg class="branch b2" viewBox="0 0 150 150"><use href="#br"/></svg><svg class="branch b3" viewBox="0 0 150 150"><use href="#br"/></svg><svg class="branch b4" viewBox="0 0 150 150"><use href="#br"/></svg><div id="intro">
 <span class="spark" style="top:32%;left:22%">✨</span>
 <span class="spark" style="top:28%;right:24%;animation-delay:.4s">✨</span>
 <span class="spark" style="top:58%;left:30%;animation-delay:.8s">✦</span>
