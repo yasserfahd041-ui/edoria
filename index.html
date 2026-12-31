@@ -66,5 +66,14 @@ h1,h2,h3,nav,.banner{font-family:'Amiri',serif}
 <div class="card"><div class="img">🍯</div><h3>منتج 3</h3><p>وصف المنتج هنا</p><div class="price">0 جنيه</div><br><button class="btn">اطلبي الآن</button></div>
 </div>
 <div class="orn">• ── 🌿 ── •</div><footer>EDORIA © 2026</footer>
-</body>
+<script>
+function reveal(){
+ document.querySelectorAll('.hero,.card,footer,.orn').forEach(el=>{
+  el.classList.add('reveal');
+  if(el.getBoundingClientRect().top < innerHeight-60) el.classList.add('show');
+ });
+}
+addEventListener('scroll',reveal);
+setTimeout(reveal,300);
+</script></body>
 </html>
